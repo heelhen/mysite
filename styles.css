@@ -1,0 +1,502 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Ruda:wght@400;600;700&display=swap");
+
+:root {
+--sims-bg: #eafffa;
+--sims-accent: #7fe3d6;
+--sims-accent-dark: #4fcbbd;
+--sims-border: #b8fff0;
+--sims-border-dark: #99d2c6; 
+--sims-shadow: rgba(0,0,0,0.25);
+--sims-text: #003b3b;
+--sims-blue: #4276b7;
+--sims-lighter-blue: #3caad6;
+--sims-light-blue: #3cb9e1;
+--sims-green: 	#21b96b;
+--sims-lighter-green: #a6e329;
+}
+
+/* MAIN PART */
+body {
+    background: linear-gradient(to left, var(--sims-bg), #ffffff);
+    padding: 0px;
+    margin: 0;
+    font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.8rem;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+/* Top right nav */
+.sims-header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    right: 0;
+    padding: 10px;
+    margin: 0;
+}
+.top-nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction:row;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;    
+}
+
+a {
+    text-decoration: none;
+}
+
+/* main center panels */
+.hero-panel {
+    margin-top: 120px;
+    text-align: center;
+    padding: 50px;
+}
+
+/* bottom left sims profile ui */
+.bottom-left {
+    position: fixed;
+    bottom: 160px;
+    left: 20px;
+    text-align: center;
+    z-index: 1100;
+}
+.profile-picture {
+    width: 180px;
+    height: 180px;
+    object-fit:scale-down;
+    border-radius: 12px;
+    border: 3px solid var(--sims-border);
+    box-shadow: 0 4px 10px var(--sims-shadow);
+}
+.name-tag {
+    margin-top: 8px;
+    padding: 6px 12px;
+    background: var(--sims-bg);
+    border-radius: 8px;
+    box-shadow: var(--sims-shadow);
+    font-weight: bold;
+}
+
+/* bottom right button panel */
+.bottom-right {
+    position: fixed;
+    bottom: 160px;
+    right: 20px;
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    z-index: 1100;
+}
+
+.sims-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    padding: 6px 10px;
+    background: var(--sims-bg);
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+.footer-panel {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Weather card styling */
+.weather-card {
+    background: var(--sims-border);
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 260px;
+}
+
+.weather-card {
+    justify-content: center;
+}
+
+.weather-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background: #ffeaa7;
+    display: grid;
+    place-items: center;
+    font-size: 1.5rem;
+    box-shadow: inset 0 -2px 0 rgba(0,0,0,0.08);
+}
+
+.weather-info {
+    display: grid;
+    gap: 4px;
+}
+
+.weather-location {
+    font-weight: bold;
+    color: var(--sims-text);
+}
+
+.weather-details {
+    color: #046b6b;
+    font-size: 0.92rem;
+}
+
+
+
+
+@media (max-width: 760px) {
+    .footer-panel {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .bottom-left,
+    .bottom-right {
+        bottom: 220px;
+    }
+}
+
+
+/* PLUMBOB-ICONS */
+/* plumbob-icon main page */
+.plumbob-icon-l, .plumbob-icon-hover-l {
+    display: block;
+    filter: drop-shadow(6px 0 6px rgba(0, 0, 0, 0.35));
+    height: 400px;
+    margin: auto;
+    width: 400px;
+}
+/* hide hover image by default */
+.plumbob-icon-hover-l {
+    display: none;
+}
+/* plumbob-icon main page: on hover change */
+.plumbob-icon-l:hover {
+    display: none;
+}
+.plumbob-icon-l:hover + .plumbob-icon-hover-l {
+    display: block;
+}
+/* plumbob-icon links and contact pages */
+.plumbob-icon, .plumbob-icon-hover {
+    display: block;
+    filter: drop-shadow(6px 0 6px rgba(0, 0, 0, 0.35));
+    height: 120px;
+    margin: auto;
+    object-fit:scale-down;
+    width: 120px;
+}
+/* hide hover image by default */
+.plumbob-icon-hover {
+    display: none;
+}
+/* on hover change */
+.plumbob-icon:hover {
+    display: none;
+}
+.plumbob-icon:hover + .plumbob-icon-hover {
+    display: block;
+}
+
+
+/* CONTACT PAGE */
+.contact-card {
+    animation: popIn 0.3s ease-out;
+    background: var(--sims-bg);
+    border: 2px solid var(--sims-border);
+    border-radius: 8px;    
+    box-shadow: 0 3px 6px var(--sims-shadow);
+    color: var(--sims-text);
+    display: grid;
+    justify-content: center;
+    line-height: 1;
+    margin: auto;
+    margin-top: 1px;
+    padding: 40px;
+    text-align: left;    
+    width: 40%;
+}
+
+/* LINKS PAGE */
+.links-section {
+    animation: popIn 0.3s ease-out;
+    background: var(--sims-bg);
+    border: 2px solid var(--sims-border);
+    border-radius: 8px;    
+    box-shadow: 0 3px 6px var(--sims-shadow);
+    color: var(--sims-text);
+    display: grid;
+    justify-content: center;
+    line-height: 1;
+    margin: auto;
+    margin-top: 50px;
+    padding: 40px;
+    text-align: left;    
+    width: 40%;   
+}
+
+
+
+/* BUTTONS */
+/* main button */
+.button {
+    background: var(--sims-accent);
+    padding: 12px 18px;
+    border-radius: 10px;
+    color: var(--sims-text);
+    font-weight: bold;
+    border: 2px solid var(--sims-border-dark);
+    box-shadow: 0 3px 6px var(--sims-shadow);
+    text-decoration: none;
+    transition: 0.2s;
+    display: inline-block;
+    margin: 2px;
+    text-align: center;
+    transform: translateY(3px);
+}
+.button:hover {
+    background: var(--sims-accent-dark);
+    transform: scale(1.05);
+}
+
+/* button to copy a set text */
+.copy-btn {
+    background: var(--sims-accent);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    padding: 4px 8px;
+}
+.copy-btn:hover {
+background: var(--sims-accent-dark);
+transform: scale(1.05);
+transform: translateY(1px);
+}
+
+/* close-buttons */
+.btn-close {
+    background: var(--sims-bg);
+    border: none;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+.btn-close:hover {
+    background: var(--sims-bg);
+}
+
+/* POPUPS */
+/* Popup window style*/
+.popup-overlay {
+    align-items:flex-end;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;              /* hides popups when page is loaded */
+    height: 100vh;
+    justify-content: flex-end;
+    left: 0;
+    padding-top: 20px;
+    position: fixed;
+    top: 0;
+    width: 100vw;
+    z-index: 9999;
+}
+/* sims 4 style pop-up window */
+.popup-window {
+    animation: popIn 0.25s ease-out;
+    background: var(--sims-bg);
+    border: 3px solid var(--sims-border);
+    border-radius: 14px;
+    box-shadow: 0 6px 16px var(--sims-shadow);
+    font-family: "Segoe UI", sans-serif;
+    margin-bottom: 100px;
+    margin-right: 10px;
+    max-height: 100vh;
+    overflow-y: auto;   
+    padding-bottom: 10px;
+    width: 600px;    
+}
+.popup-header {
+    background: var(--sims-bg);
+    border-bottom: 1px solid var(--sims-border);
+    border-radius: 12px 12px 0 0;
+    display: flex;
+    font-weight: bold;
+    justify-content: space-between;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+.popup-content {
+    line-height: 1.5;
+    max-height: 60vh;
+    overflow-y: auto;   
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-top: 5px;
+}
+
+.popup-content-skills {
+    column-count: 2; 
+    line-height: 1.3;
+    max-height: 60vh;
+    overflow-y: auto;   
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-top: 5px; 
+}
+.skill-group {
+    break-inside: avoid;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+h4 {
+    font-size: medium;
+}
+.info {
+    font-size: small;
+}
+
+@keyframes popIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Music player styling */
+.player-controls {
+    font-size: large;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    align-items: center;
+}
+
+.footer-panel > .player-container {
+    align-items: center;
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex: 0 1 auto;  
+    justify-content: center;  
+    padding: 8px;
+    width: 800px;
+    position: relative;
+}
+
+#player {
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    position: absolute;
+    left: -9999px;
+}
+
+#music-title {
+    font-size: 0.8rem;
+    text-align: center;
+    font-weight: 500;
+    color: #212121;
+    margin: 10px 0 10px 0;
+    font-family: "Poppins", sans-serif;
+}
+
+#music-artist {
+    font-size: 0.75rem;
+    text-align: center;
+    color: #c6bfbf;
+    margin: 10px 0 10px 0;
+    font-family: "Poppins", sans-serif;
+    padding: 5px;
+}
+
+.player-progress {
+    background-color: #c6bfbf;
+    border-radius: 5px;
+    height: 5px;
+    width: 70%;
+    margin: 40px auto 35px;
+    position: relative;
+    cursor: pointer;
+}
+
+.progress {
+    background-color: #212121;
+    border-radius: 5px;
+    height: 100%;
+    width: 0%;
+    transition: all 0.2s linear;
+}
+
+.music-duration {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: -25px;
+    color: #666;
+    font-size: 0.75rem;
+}
+
+.footer-panel > .player-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+    gap: 30px;
+    flex: 0 1 auto;
+    min-width: auto;
+}
+
+.footer-panel > .player-controls i {
+    font-size: 24px;
+    color: var(--sims-text);
+    cursor: pointer;
+    user-select: none;
+    transition: all 0.3s ease-in;
+    background: var(--sims-accent);
+    border: 2px solid var(--sims-border-dark);
+    border-radius: 10px;
+    padding: 12px 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px var(--sims-shadow);
+    opacity: 0.95;
+}
+
+.footer-panel > .player-controls i:hover {
+    background: var(--sims-accent-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px var(--sims-shadow);
+}
+
+.footer-panel > .player-controls .fa-play,
+.footer-panel > .player-controls #play {
+    font-size: 28px;
+    padding: 14px 16px;
+}

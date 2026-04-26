@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Heidi Nummela</title>
+    <link rel="stylesheet" href="../styles.css" type="text/css">
+    <meta name="viewport" content="width=device-width" />
+</head>
+    <body>
+        
+        <!--top right sims 4 navigation: home, links, contact info-->
+        <header class="sims-header">
+            <nav class="top-nav">
+                <ul>
+                    <li class="button"><a href="links.html">Links</a></li>
+                    <li class="button"><a href="contact.html">Contact</a></li>
+                    <li class="button"><a href="../index.html">Home</a></li>
+                </ul>
+            </nav>
+   
+
+        <!-- main section -->
+        <main class="main-section">
+            <!-- plumbob photo -->
+             <div class="plumbob">
+                <a id="plumbob">
+                    <img src="../images/plumbob-shaded-darker.png" 
+                        class="plumbob-icon" 
+                        alt="sims plumbob icon">
+                    <img class="plumbob-icon-hover" 
+                        src="../images/plumbob-shaded.png" 
+                        alt="lighter coloured plumbob when hovered over it" />
+                </a>
+             </div>
+
+            <section class="links-section">  
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/heidi-nummela-73bb20203/">https://www.linkedin.com/in/heidi-nummela-73bb20203/</a></p> <!--change link to pic of linkedin logo-->
+                <p><strong>GitHub:</strong> <a href="https://github.com/heelhen">https://github.com/heelhen</a></p>
+            </section>
+        </main>
+
+        <!--bottom left (portrait area)-->
+        <div class="bottom-left">
+            <img src="../images/profile-picture.jpg" class="profile-picture" alt="Profile picture.">
+            <div class="name-tag">Heidi Nummela</div>
+        </div>
+
+        <!--bottom right buttons-->
+        <div class="bottom-right">
+            <button id= "skillsBtn" class="button" >Skills</button>
+            <button id="workBtn" class="button" >Work experience</button>
+            <button id="eduBtn" class="button">Education</button>
+        </div>
+
+        <!--education information popup-->
+        <div id="eduPopup" class="popup-overlay">
+            <div class="popup-window">
+                <div class="popup-header">
+                    <p>Education history</p>
+                    <button id="closeEdu" class="btn-close">X</button>
+                </div>
+
+                <div class="popup-content">
+                    <p><strong>2019 - 2022</strong> Nakkila High School</p>
+                    <p><strong>2022 - 2025</strong> Bachelor of Computer Science - University of Turku</p>
+                    <p><strong>2026 - ongoing</strong> Master of Computer Science - University of Turku</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!--work information popup-->
+        <div id="wrkPopup" class="popup-overlay">
+            <div class="popup-window">
+                <div class="popup-header">
+                    <p>Work experience</p>
+                    <button id="closeWork" class="btn-close">X</button>
+                </div>
+
+                <div class="popup-content">
+                    <h4><strong>6/2019 ja 7/2019</strong> Working at church camps</h4>
+                    <h4><strong>6/2021</strong> Tutustu työelämään ja tienaa apprenticeship at Tokmanni</h4>
+                    <ul class="info">
+                        <li>Filling shelves</li>
+                        <li>Customer service</li>
+                    </ul>
+                    <h4><strong>6-7/2021</strong> Gardening work at Harjavalta Hospital</h4>
+                    <ul class="info">
+                        <li>Mowing grass, sweeping roads and raking leaves</li>
+                        <li>Making sure of the cleanliness and safety of the area</li>
+                    </ul>
+                    <h4><strong>4-8/2022 ja 5-8/2023</strong> Store employee Tokmanni Harjavalta</h4>
+                    <ul class="info">
+                        <li>Working at the cash register</li>
+                        <li>Filling shelves</li>
+                        <li>Helping customers</li>
+                    </ul>
+                    <h4><strong>5-8/2024 ja 12/2024-1/2025</strong> Store employee S-market Harjavalta</h4>
+                    <ul class="info">
+                        <li>Working at the cash register</li>
+                        <li>Filling shelves</li>
+                        <li>Helping customers</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!--skill information popup-->
+        <div id="skllPopup" class="popup-overlay">
+            <div class="popup-window">
+                <div class="popup-header">
+                    <p>Skills</p>
+                    <button id="closeSkills" class="btn-close">X</button>
+                </div>
+
+                <div class="popup-content-skills">
+                    <div class="skill-group">
+                        <h3>Programming languages</h3>
+                        <ul class="info">
+                            <li>Python</li>
+                            <li>Java</li>
+                            <li>JavaScript</li>
+                            <li>C</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="skill-group">
+                        <h3>Languages</h3>
+                        <ul class="info">
+                            <li>Finnish - native language</li>
+                            <li>English - fluent</li>
+                            <li>Swedish - good</li>
+                            <li>German - decent</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="../bottom-bar/education.js"></script>
+        <script src="../bottom-bar/skills.js"></script>
+        <script src="../bottom-bar/work-exp.js"></script>
+        
+        
+    </body>
+</html>
